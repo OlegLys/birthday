@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днем Рождения, Дашко!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="page1" class="page active">
+        <div class="card envelope-card">
+            <div class="envelope-image">
+                </div>
+            <p class="question">Открыть???</p>
+            <p class="emoji-line">(*^▽^*)</p>
+            <div class="button-group">
+                <button class="pink-btn pulse" onclick="nextPage(2)">Доо!</button>
+                <button class="teal-btn pulse" onclick="alert('😔')">Нее</button>
+            </div>
+        </div>
+      
+    </div>
+
+    <div id="page2" class="page">
+        <div class="card birthday-card">
+            <div class="image-with-hearts">
+                </div>
+            <h1 class="pink-text">С ДЕРЕШКОЙ</h1>
+            <h2 class="pink-text">БРАТИК</h2>
+            <p class="date">(4 December 2025)</p>
+            <p class="instruction">Нажимаай!(●'◡'●)</p>
+            <button class="pink-btn pulse" onclick="nextPage(3)">Дальшее!</button>
+        </div>
+    
+    </div>
+
+    <div id="page3" class="page">
+        <div class="card message-card">
+            <div class="image-message">
+                </div>
+            <h3 class="message-title">Моей любимее!</h3>
+            <br></br>
+            <p class="message-text">
+                Братик, от души поздравляю тебя с дерешкой! Пусть все твои
+                мечты сбудутся, пусть будет счастье всегра с тобой. Желаю тебе благ, достатка, а также
+                кpепкого здоpовья. Пусть любимые люди всегда будут pядом. Почаще улыбайся и укpашай этот
+                миp! Будь счастлива, любима! Пусть всё то добpо и подаpенное, котоpые ты излучаешь, веpнется к
+                тебе с стокpатным pазмеpом. Пусть pядом всегда будут находиться твои pодные и близкие, котоpые
+                будут вдохновлять тебя и помогать осуществлять твои мечты!^_^
+            </p>
+            <button class="pink-btn pulse end-btn" onclick="alert('С днем рождения, пупсек!')">(❁´◡`❁)</button>
+        </div>
+    </div>
+
+    <script>
+        function nextPage(pageNumber) {
+            // Скрываем все страницы
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            // Показываем нужную страницу
+            document.getElementById('page' + pageNumber).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
